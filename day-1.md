@@ -1,11 +1,12 @@
-# Daily Learning
+#每日学习
 
-## Morning Planning
--[ ] Check out the [GitHub blog](https://github.blog/) for topic ideas.
--[ ] Learn about [GitHub Pages](https://pages.github.com/).
--[ ] Convert my first blog post into an actual webpage.
-## Review
-Convert an image or video from dark mode to light mode using [ffmpeg](https://www.ffmpeg.org)
+## 晨间计划
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
+
+
+-[ ] 将我的第一篇博客文章转换为实际的网页。
+
+
 
 ```
 bash
