@@ -1,9 +1,9 @@
 # Daily Learning
 
 ## Morning Planning
-[ ] Check out the [GitHub blog](https://github.blog/) for topic ideas.
-[ ] Learn about [GitHub Pages](https://pages.github.com/).
-[ ] Convert my first blog post into an actual webpage.
+-[ ] Check out the [GitHub blog](https://github.blog/) for topic ideas.
+-[ ] Learn about [GitHub Pages](https://pages.github.com/).
+-[ ] Convert my first blog post into an actual webpage.
 ## Review
 Convert an image or video from dark mode to light mode using [ffmpeg](https://www.ffmpeg.org)
 
